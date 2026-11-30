@@ -14,11 +14,14 @@
 # LISTA DE MÓDULOS
 
 * **Aplicaciones web**
-* **Digitalitzación Aplicada al Sistema Productivo**
+* **Digitalitzación aplicada al sistema productivo**
 * **Itinerario personal de la ocupabilidad**
 * **Modulo optativo**
 * **Proyecto intermodular**
 * **Seguridad informatica**
+* **Servicios en red**
+* **Sistemas operativos en red**
+* **Sostenibilidad aplicada al sistema productivo**
 
 ---
 
@@ -26,7 +29,7 @@
 
 * **Pilar Maria Perello Pascual**
 * **Borja Mantecon Fernandez**
-* **Enrique** 
+* **Enrique Galduf Tel** 
 * **Juan Antonio Gomez Gomez** 
 * **Noelia Palomino Forrt**
 * **Sergio Laguna Olmo**
