@@ -1,5 +1,5 @@
 [AULES](https://aules.edu.gva.es/fp/my/)-Acceso a Aules
-# IES FAUSTI BARBERA
+# _IES FAUSTI BARBERA_  :school:
 
 ![Logo del centro](https://portal.edu.gva.es/faustibarbera/wp-content/uploads/sites/1403/2022/03/cropped-logoinstituto.jpeg)
 
@@ -25,13 +25,13 @@
 
 ---
 
-##  LISTA DE DOCENTES
+##  LISTA DE DOCENTES :teacher:
 
 * **Pilar Maria Perello Pascual**
 * **Borja Mantecon Fernandez**
 * **Enrique Galduf Tel** 
 * **Juan Antonio Gomez Gomez** 
 * **Noelia Palomino Forrt**
-* **Sergio Laguna Olmo**
+* **Sergio Laguna Olmo** :heart:
 * **Raul Martinez Salvador**
 * **Maria Inmaculada Pradillo Vilanova**
