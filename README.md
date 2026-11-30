@@ -18,7 +18,7 @@
 * **Itinerario personal de la ocupabilidad**
 * **Modulo optativo**
 * **Proyecto intermodular**
-* **Seguridad **
+* **Seguridad informatica**
 
 ---
 
